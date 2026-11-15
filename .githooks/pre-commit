@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+dart run tool/sync_readme.dart
+git add HUMAN_README.html
